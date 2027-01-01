@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062539">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="ThermoFlow support for iPhone. Learn about thermal states, brightness, Shortcuts automations and connection controls.">
+  <title>Support and contact | ThermoFlow</title>
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="alternate" hreflang="pt-BR" href="../pt/">
+  <link rel="alternate" hreflang="en-US" href="../en/">
+  <link rel="alternate" hreflang="es-ES" href="../es/">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <div class="top wrap">
+      <a class="brand" href="./" aria-label="ThermoFlow · Support and contact">
+        <img src="../icon.png" alt="" width="48" height="48">
+        ThermoFlow
+      </a>
+      <nav aria-label="Languages">
+        <a lang="pt-BR" hreflang="pt-BR" href="../pt/" aria-label="Português">PT</a>
+        <a lang="en-US" hreflang="en-US" href="../en/" aria-label="English" aria-current="page">EN</a>
+        <a lang="es-ES" hreflang="es-ES" href="../es/" aria-label="Español">ES</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <section class="guide">
+      <div class="wrap">
+        <h1>Is your iPhone getting hot?</h1>
+        <p class="lead">Tap <strong>Evaluate now</strong> on the ThermoFlow <strong>Dashboard</strong>. iOS reports a thermal state. Temperatures shown in degrees refer to outdoor conditions.</p>
+        <section class="legend" aria-labelledby="legend">
+          <h2 id="legend">Brightness limit by thermal state</h2>
+          <ol class="scale" role="list">
+            <li><strong>Normal</strong><span class="keep">No limit</span></li>
+            <li><strong>Moderate</strong><span>55%</span></li>
+            <li><strong>Serious</strong><span>40%</span></li>
+            <li><strong>Critical</strong><span>30%</span></li>
+          </ol>
+          <p class="note">With automatic adjustments on, ThermoFlow only dims the screen if brightness exceeds the limit.</p>
+        </section>
+      </div>
+    </section>
+    <section class="faq" aria-labelledby="questions">
+      <div class="wrap split">
+        <h2 id="questions">Common questions</h2>
+        <div>
+          <details open>
+            <summary>What should I do if my iPhone is very hot?</summary>
+            <p>In the Serious state, stop demanding tasks and take a break. If you see the Critical state or an iOS temperature warning, stop using your iPhone and follow <a href="https://support.apple.com/en-us/118431">Apple’s guidance</a>. ThermoFlow cannot cool the hardware or replace the built-in protections on your iPhone.</p>
+          </details>
+          <details>
+            <summary>Can I monitor my iPhone without changing settings?</summary>
+            <p>Yes. Turn off <strong>Automatic adjustments</strong> on the <strong>Dashboard</strong>. Readings continue and you can still review your history. You don’t need to install shortcuts to check the thermal state.</p>
+            <p>Go to <strong>Settings → Monitoring → Check every</strong> to choose the interval while the app is open. The default is 5 minutes. <strong>Evaluate now</strong> runs a check without delaying the next one.</p>
+          </details>
+          <details>
+            <summary>Which shortcuts should I install?</summary>
+            <p>Tap the gear on the Dashboard and find <strong>Shortcuts</strong>. Tap each name to install or confirm it. <strong>ThermoFlow Energia</strong> turns on Low Power Mode while the app is open.</p>
+            <p>In Shortcuts, enable only one notification automation. Use <strong>ThermoFlow Proteção</strong> for brightness and Low Power Mode, or <strong>ThermoFlow Conexões</strong> to include approved connection changes. Keep the original names.</p>
+            <p>If the permission prompt didn’t appear, confirm installation and tap <strong>ThermoFlow Conexões → Prepare permission</strong>. This exchanges brightness and commands without changing settings. Choose <strong>Always Allow</strong> only if you want to allow this sharing on future runs.</p>
+          </details>
+          <details>
+            <summary>Why didn’t anything change while I used another app?</summary>
+            <p>iOS decides when background tasks run. After two intervals without a reading, a notification may trigger the automation. Receiving a notification alone doesn’t confirm that the shortcut ran.</p>
+            <p>Check <strong>Settings → Permissions</strong> and the automation in Shortcuts. Low Power Mode may pause Background App Refresh. To check immediately, open ThermoFlow and tap <strong>Evaluate now</strong>.</p>
+          </details>
+          <details>
+            <summary>What can disconnect and how do I reconnect?</summary>
+            <p>Choose each option in <strong>Settings → Connections</strong>. In the Serious or Critical state, the shortcut can turn off AirDrop receiving, Personal Hotspot and Bluetooth. It can turn off cellular data only in the Critical state. These changes can interrupt internet access and disconnect accessories.</p>
+            <p>Turn AirDrop and Personal Hotspot back on manually. To restart Bluetooth, ThermoFlow needs your permission and must confirm that Bluetooth was on and then turned off. After two Normal readings at least 5 minutes apart, it checks that Bluetooth is still off.</p>
+            <p><strong>Turn data back on after cooling</strong> is on by default. Once the shortcut confirms the request to turn cellular data off and there are two Normal readings at least 5 minutes apart, ThermoFlow can turn data on even if it was off before your iPhone got hot. Deselect this option to turn it on manually.</p>
+          </details>
+          <details>
+            <summary>Can I use weather without sharing my location?</summary>
+            <p>In <strong>Dashboard → Outdoor weather</strong>, enter the temperature in °C or °F and tap <strong>Save weather</strong>. The reading is valid for 60 minutes. Entering a value manually or through Shortcuts disables automatic updates. You can also select <strong>Turn off automatic updates</strong> on this screen.</p>
+          </details>
+          <details>
+            <summary>Where can I save or delete my readings?</summary>
+            <p>In <strong>History</strong>, tap <strong>Export JSON → Share diagnostics</strong> to choose where to save a copy. To delete readings and pause protection, choose <strong>Clear history → Pause and clear</strong>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split contact" aria-labelledby="contact">
+      <h2 id="contact">Contact Lab2hub</h2>
+      <div>
+        <p>Tell us your iPhone model, iOS version and what happened. Please leave out personal information. Sharing diagnostics is optional.</p>
+        <p><a href="mailto:lab2hub@gmail.com">lab2hub@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="bottom wrap">
+      <span>© 2027 Lab2hub</span>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>
